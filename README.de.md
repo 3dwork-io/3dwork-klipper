@@ -14,7 +14,7 @@ bash <(curl -s https://raw.githubusercontent.com/3dwork-io/3dwork-klipper/dev/in
 
 Das Bundle wird nur geladen`macros/macros_*.cfg`. Alte Dateien ohne Präfix
 (`start_print.cfg`,`end_print.cfg`,`pause.cfg`,`resume.cfg`,`cancel_print.cfg`,`change_filament.cfg`,`move_park.cfg`,`test_speed.cfg`,`test_kinematics.cfg`,`var_globals.cfg`) wurden entfernt: ihre
-Aktiver Inhalt befindet sich in Dateien`macros_*`(`CHANGE_FILAMENT`,`M600`,`M601`,`NOTIFY`,`BEEP`Und`_CLEAR_DISPLAY`sind jetzt drin`macros/macros_change_filament.cfg`). Wenn Sie welche in Ihrem Dokument angegeben haben`printer.cfg`, löschen Sie diese Zeile: Sie ist bereits im Bundle enthalten.
+Aktiver Inhalt befindet sich in Dateien`macros_*`(`CHANGE_FILAMENT`,`M601`,`NOTIFY`,`BEEP`Und`_CLEAR_DISPLAY`sind jetzt drin`macros/macros_change_filament.cfg`; `M600` ist in`macros/macros_filament_basics.cfg`, das pausiert, entlädt und Meldungen anzeigt). Wenn Sie welche in Ihrem Dokument angegeben haben`printer.cfg`, löschen Sie diese Zeile: Sie ist bereits im Bundle enthalten.
 
 ## Was ist das?
 
@@ -29,7 +29,7 @@ Aktiver Inhalt befindet sich in Dateien`macros_*`(`CHANGE_FILAMENT`,`M600`,`M601
 
 ## Dokumentation
 
-📖**[Komplette Anleitung](https://3dwork-io.github.io/3dwork-klipper/)**
+📖**[Komplette Anleitung](https://klipper.3dwork.io/klipper/mejoras/3dwork-klipper-bundle)**
 
 Die Dokumentation umfasst:
 

@@ -17,10 +17,12 @@ El bundle solo carga `macros/macros_*.cfg`. Los ficheros antiguos sin prefijo
 (`start_print.cfg`, `end_print.cfg`, `pause.cfg`, `resume.cfg`,
 `cancel_print.cfg`, `change_filament.cfg`, `move_park.cfg`,
 `test_speed.cfg`, `test_kinematics.cfg`, `var_globals.cfg`) se eliminaron: su
-contenido activo vive en los ficheros `macros_*` (`CHANGE_FILAMENT`, `M600`,
-`M601`, `NOTIFY`, `BEEP` y `_CLEAR_DISPLAY` están ahora en
-`macros/macros_change_filament.cfg`). Si incluías alguno a mano en tu
-`printer.cfg`, borra esa línea: ya viene en el bundle.
+contenido activo vive en los ficheros `macros_*` (`CHANGE_FILAMENT`,
+`M601`, `NOTIFY`, `BEEP` y `_CLEAR_DISPLAY` están en
+`macros/macros_change_filament.cfg`; `M600` está en
+`macros/macros_filament_basics.cfg`, que es el que pausa, descarga y avisa).
+Si incluías alguno a mano en tu `printer.cfg`, borra esa línea: ya viene en
+el bundle.
 
 ## ¿Qué es esto?
 
@@ -35,7 +37,7 @@ contenido activo vive en los ficheros `macros_*` (`CHANGE_FILAMENT`, `M600`,
 
 ## Documentación
 
-📖 **[Guía completa](https://3dwork-io.github.io/3dwork-klipper/)**
+📖 **[Guía completa](https://klipper.3dwork.io/klipper/mejoras/3dwork-klipper-bundle)**
 
 La documentación incluye:
 - Instalación paso a paso

@@ -1,6 +1,6 @@
 site_name: 3Dwork Klipper
 site_description: Paquete de macros y configuraciones para Klipper
-site_url: https://3dwork-io.github.io/3dwork-klipper/
+site_url: https://klipper.3dwork.io/klipper/mejoras/3dwork-klipper-bundle
 site_author: 3Dwork
 
 theme:

@@ -14,7 +14,7 @@ bash <(curl -s https://raw.githubusercontent.com/3dwork-io/3dwork-klipper/dev/in
 
 The bundle only loads`macros/macros_*.cfg`. Old files without prefix
 (`start_print.cfg`,`end_print.cfg`,`pause.cfg`,`resume.cfg`,`cancel_print.cfg`,`change_filament.cfg`,`move_park.cfg`,`test_speed.cfg`,`test_kinematics.cfg`,`var_globals.cfg`) were removed: their
-active content lives in files`macros_*`(`CHANGE_FILAMENT`,`M600`,`M601`,`NOTIFY`,`BEEP`y`_CLEAR_DISPLAY`are now in`macros/macros_change_filament.cfg`). If you included any on hand in your`printer.cfg`, delete that line: it already comes in the bundle.
+active content lives in files`macros_*`(`CHANGE_FILAMENT`,`M601`,`NOTIFY`,`BEEP`y`_CLEAR_DISPLAY`are now in`macros/macros_change_filament.cfg`; `M600` is in`macros/macros_filament_basics.cfg`, the one that pauses, unloads and shows messages). If you included any on hand in your`printer.cfg`, delete that line: it already comes in the bundle.
 
 ## What is this?
 
@@ -29,7 +29,7 @@ active content lives in files`macros_*`(`CHANGE_FILAMENT`,`M600`,`M601`,`NOTIFY`
 
 ## Documentation
 
-📖**[Complete guide](https://3dwork-io.github.io/3dwork-klipper/)**
+📖**[Complete guide](https://klipper.3dwork.io/klipper/mejoras/3dwork-klipper-bundle)**
 
 Documentation includes:
 

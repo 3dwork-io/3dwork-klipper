@@ -1,4 +1,4 @@
-# 3Dwork Clipper
+# 3Dwork Klipper
 
 > Klipper Macro, Settings and Tools Pack
 
@@ -18,7 +18,7 @@ active content lives in files`macros_*`(`CHANGE_FILAMENT`,`M601`,`NOTIFY`,`BEEP`
 
 ## What is this?
 
-**3Dwork Clipper**is a set of macros and settings that make it easy to use Klipper on your 3D printer.
+**3Dwork Klipper** is a set of macros and settings that make it easy to use Klipper on your 3D printer.
 
 ### Features
 
@@ -39,10 +39,10 @@ Documentation includes:
 -   Supported plates
 -   Troubleshooting
 
-## Medium
+## Support
 
--   [Issues](https://github.com/3dwork-io/3dwork-klipper/issues)— Report problems
--   [Discord 3Dwork](https://discord.gg/3dwork)- Community
+-   [Issues](https://github.com/3dwork-io/3dwork-klipper/issues) — Report problems
+-   [Discord 3Dwork](https://discord.gg/3dwork) — Community
 
 * * *
 

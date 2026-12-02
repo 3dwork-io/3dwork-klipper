@@ -1,4 +1,4 @@
-# Tagliatore di lavoro 3D
+# 3Dwork Klipper
 
 > Pacchetto macro, impostazioni e strumenti di Klipper
 
@@ -39,10 +39,10 @@ La documentazione include:
 -   Piatti supportati
 -   Risoluzione dei problemi
 
-## Medio
+## Supporto
 
--   [Problemi](https://github.com/3dwork-io/3dwork-klipper/issues)— Segnalare problemi
--   [Discordia 3Dwork](https://discord.gg/3dwork)- Comunità
+-   [Problemi](https://github.com/3dwork-io/3dwork-klipper/issues) — Segnalare problemi
+-   [Discord 3Dwork](https://discord.gg/3dwork) — Comunità
 
 * * *
 

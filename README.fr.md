@@ -1,4 +1,4 @@
-# Tondeuse 3Dwork
+# 3Dwork Klipper
 
 > Macro Klipper, pack de paramètres et d'outils
 
@@ -18,7 +18,7 @@ le contenu actif réside dans des fichiers`macros_*`(`CHANGE_FILAMENT`,`M601`,`N
 
 ## Qu'est-ce que c'est?
 
-**Tondeuse 3Dwork**est un ensemble de macros et de paramètres qui facilitent l'utilisation de Klipper sur votre imprimante 3D.
+**3Dwork Klipper** est un ensemble de macros et de paramètres qui facilitent l'utilisation de Klipper sur votre imprimante 3D.
 
 ### Caractéristiques
 
@@ -39,10 +39,10 @@ Les documents comprennent :
 -   Plaques supportées
 -   Dépannage
 
-## Moyen
+## Support
 
--   [Problèmes](https://github.com/3dwork-io/3dwork-klipper/issues)— Signaler des problèmes
--   [Discorde 3Dwork](https://discord.gg/3dwork)- Communauté
+-   [Problèmes](https://github.com/3dwork-io/3dwork-klipper/issues) — Signaler des problèmes
+-   [Discord 3Dwork](https://discord.gg/3dwork) — Communauté
 
 * * *
 

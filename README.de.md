@@ -1,4 +1,4 @@
-# 3Dwork Clipper
+# 3Dwork Klipper
 
 > Klipper-Makro, Einstellungen und Tools-Paket
 
@@ -18,7 +18,7 @@ Aktiver Inhalt befindet sich in Dateien`macros_*`(`CHANGE_FILAMENT`,`M601`,`NOTI
 
 ## Was ist das?
 
-**3Dwork Clipper**ist eine Reihe von Makros und Einstellungen, die die Verwendung von Klipper auf Ihrem 3D-Drucker vereinfachen.
+**3Dwork Klipper** ist eine Reihe von Makros und Einstellungen, die die Verwendung von Klipper auf Ihrem 3D-Drucker vereinfachen.
 
 ### Merkmale
 
@@ -39,10 +39,10 @@ Die Dokumentation umfasst:
 -   Unterstützte Platten
 -   Fehlerbehebung
 
-## Medium
+## Support
 
--   [Probleme](https://github.com/3dwork-io/3dwork-klipper/issues)— Probleme melden
--   [Discord 3Dwork](https://discord.gg/3dwork)- Gemeinschaft
+-   [Probleme](https://github.com/3dwork-io/3dwork-klipper/issues) — Probleme melden
+-   [Discord 3Dwork](https://discord.gg/3dwork) — Gemeinschaft
 
 * * *
 
